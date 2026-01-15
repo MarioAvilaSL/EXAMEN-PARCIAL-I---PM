@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    /* --- Configuración Esencial --- */
+    "target": "es6",                     // Versión de JavaScript a la que se compila (muy compatible)
+    "module": "commonjs",                // El sistema de módulos que usa Node.js
+    "rootDir": "./src",                  // Directorio raíz de tus archivos TypeScript
+    "outDir": "./dist",                  // Directorio donde se guardará el JavaScript compilado
+
+    /* --- Interoperabilidad de Módulos --- */
+    "esModuleInterop": true,             // La opción MÁS IMPORTANTE. Permite usar 'import' con librerías como Express.
+    "resolveJsonModule": true,           // Permite importar archivos .json
+
+    /* --- Calidad y Rigurosidad del Código --- */
+    "strict": true,                      // Activa todas las comprobaciones estrictas de tipos
+    "forceConsistentCasingInFileNames": true, // Evita errores de mayúsculas/minúsculas en los nombres de archivo
+
+    /* --- Optimización --- */
+    "skipLibCheck": true                 // Omite la comprobación de tipos en los archivos de declaración (.d.ts) para compilar más rápido
+  }
+}
